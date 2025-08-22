@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobeTrek - Travel Adventures</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Three.js for 3D effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Particles.js for background effects -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <a href="#">GLOBETREK</a>
+        </div>
+        
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#destinations">DESTINATIONS</a></li>
+                <li><a href="#about">ABOUT ME</a></li>
+                <li><a href="#gallery">GALLERY</a></li>
+                <li><a href="#travel-tips">TRAVEL TIPS</a></li>
+            </ul>
+        </nav>
+        
+        <div class="language-selector">
+            <a href="#" class="active">EN</a>
+            <a href="#" data-lang="bn">BN</a>
+        </div>
+        
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Section with 3D Globe -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>EXPLORE THE WORLD</h1>
+            <h2>GLOBETREK</h2>
+            <div class="year-tag">2025</div>
+            <p class="hero-subtitle">Discover breathtaking destinations with Faysal</p>
+        </div>
+        
+        <div class="hero-image">
+            <div class="image-container parallax-bg"></div>
+            <!-- 3D Globe container -->
+            <div id="globe-container" class="globe-container"></div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+    
+    <!-- Destinations Section -->
+    <section id="destinations" class="design-trend">
+        <div class="section-header">
+            <h2>FEATURED DESTINATIONS</h2>
+            <div class="underline"></div>
+        </div>
+        
+        <div class="trend-content">
+            <div class="trend-text">
+                <h3>EXPLORE</h3>
+                <div class="trend-title">AMAZING PLACES</div>
+                <p>হ্যালো, আমি ফয়সাল! 
+                    আমার কাছে ভ্রমণ মানে শুধু নতুন জায়গায় যাওয়া নয়—এটা হলো ছোট ছোট মুহূর্তগুলোকে ধরা, লুকানো গল্পগুলোকে খুঁজে বের করা, আর এমন স্মৃতি তৈরি করা যা যাত্রা শেষ হওয়ার অনেক পরেও থেকে যায়।
+                    
+                    GLOBETREK হলো আমার নিজের জায়গা, যেখানে আমি সেই অভিজ্ঞতাগুলো শেয়ার করি—শব্দে, ছবিতে আর পথের গল্পে। মনোমুগ্ধকর প্রাকৃতিক দৃশ্য থেকে শুরু করে মানুষের সঙ্গে ছোট ছোট সাক্ষাৎ—প্রতিটি ভ্রমণই আমার জীবনে নতুন এক অধ্যায় যোগ করে।
+                    
+                    এসো, আমার সঙ্গে এই যাত্রায় যোগ দাও, যেখানে শিখি, আবিষ্কার করি আর স্মৃতিগুলোকে ধরে রাখি, যা সবসময় চলমান থাকে। </p>
+                <p>Hi, I'm Faysal! 
+                    Traveling has always been more than just visiting places for me—it's about capturing the little moments, the hidden stories, and the memories that stay with us long after the journey ends.</p>
+                
+                <div class="destination-cards">
+                    <div class="destination-card" data-destination="bali">
+                        <h4>Saint Martin</h4>
+                        <p>Explore the magical island with stunning beaches and rich culture</p>
+                    </div>
+                    <div class="destination-card" data-destination="paris">
+                        <h4>Sylhet</h4>
+                        <p>Discover the city of lights and its romantic atmosphere</p>
+                    </div>
+                    <div class="destination-card" data-destination="tokyo">
+                        <h4>Cox's Bazar</h4>
+                        <p>Experience the perfect blend of tradition and futuristic innovation</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="trend-image">
+                <div class="image-hover-effect parallax-element" data-speed="0.3"></div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Me Section -->
+    <section id="about" class="synergy">
+        <!-- Add particle background container -->
+        <div id="particles-js" class="particles-container"></div>
+        
+        <div class="section-header">
+            <h2>ABOUT ME</h2>
+            <div class="underline"></div>
+        </div>
+        
+        <div class="synergy-content">
+            <div class="synergy-text">
+                <p>GLOBETREK is my space to share travel experiences—through words, photos, and stories from the road. From breathtaking landscapes to simple encounters with people, every journey adds a new chapter to my life.</p>
+            </div>
+            
+            <!-- 3D Rotating Cube -->
+            <div class="cube-container">
+                <div class="cube">
+                    <div class="cube-face front">EXPLORER</div>
+                    <div class="cube-face back">PHOTOGRAPHER</div>
+                    <div class="cube-face right">STORYTELLER</div>
+                    <div class="cube-face left">ADVENTURER</div>
+                    <div class="cube-face top">TRAVELER</div>
+                    <div class="cube-face bottom">GLOBETROTTER</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="synergy-grid">
+            <div class="synergy-item">
+                <div class="synergy-image" style="background-image: url('images/IMG_4050.jpg');"></div>
+                <h3>My Story</h3>
+                <p>I started traveling in 2018 and have since visited over 20 countries across 4 continents. My passion is capturing authentic moments and sharing the beauty of diverse cultures.</p>
+            </div>
+            
+            <div class="synergy-item">
+                <div class="synergy-image" style="background-image: url('images/IMG_4417.jpg');"></div>
+                <h3>Photography</h3>
+                <p>I specialize in landscape and street photography, using both digital and film cameras to capture the essence of each destination in its most authentic form.</p>
+            </div>
+            
+            <div class="synergy-item">
+                <div class="synergy-image" style="background-image: url('images/IMG_3186.jpg');"></div>
+                <h3>Travel Philosophy</h3>
+                <p>I believe in sustainable travel that respects local cultures and environments. My goal is to inspire others to explore the world with curiosity and responsibility.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Gallery Section -->
+    <section id="gallery" class="exhibition">
+        <div class="section-header">
+            <h2>TRAVEL GALLERY</h2>
+            <div class="underline"></div>
+        </div>
+        
+        <div class="exhibition-content">
+                <h3>Captured Moments</h3>
+                <p>A collection of my favorite travel photographs from around the world. Each image tells a story of adventure, culture, and the beauty of our planet.</p>
+                <a href="#" class="view-exhibition">View All Photos</a>
+            </div>
+        
+        <div class="exhibition-gallery">
+            <!-- Gallery navigation buttons -->
+            <div class="gallery-nav">
+                <button class="prev-button"><i class="fas fa-chevron-left"></i></button>
+                <button class="next-button"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            
+            <!-- Gallery items with explicit style for testing -->
+            <div class="gallery-item parallax-element" data-speed="0.2" data-image="IMG_3186.jpg" style="background-image: url('images/IMG_3186.jpg') !important;"></div>
+            <div class="gallery-item parallax-element" data-speed="0.3" data-image="IMG_4050.jpg" style="background-image: url('images/IMG_4050.jpg') !important;"></div>
+            <div class="gallery-item parallax-element" data-speed="0.1" data-image="IMG_4417.jpg" style="background-image: url('images/IMG_4417.jpg') !important;"></div>
+            <div class="gallery-item parallax-element" data-speed="0.2" data-image="IMG_4477.jpg" style="background-image: url('images/IMG_4477.jpg') !important;"></div>
+            <div class="gallery-item parallax-element" data-speed="0.3" data-image="IMG_4799.jpg" style="background-image: url('images/IMG_4799.jpg') !important;"></div>
+            <div class="gallery-item parallax-element" data-speed="0.1" data-image="IMG_5241.jpg" style="background-image: url('images/IMG_5241.jpg') !important;"></div>
+        </div>
+        
+        <div class="exhibition-cta">
+            <a href="#" class="cta-button">EXPLORE MORE</a>
+        </div>
+    </section>
+    
+    <!-- Travel Tips Section -->
+    <section id="travel-tips" class="future">
+        <div class="section-header">
+            <h2>TRAVEL TIPS</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="future-content">
+            <div class="tips-container">
+                <div class="tip-card">
+                    <div class="tip-card-inner">
+                        <div class="tip-card-front">
+                            <h3>Packing Essentials</h3>
+                            <p>Always pack light but smart. Roll clothes instead of folding them to save space.</p>
+                            <div class="tip-icon"><i class="fas fa-suitcase fa-3x"></i></div>
+                        </div>
+                        <div class="tip-card-back">
+                            <h3>Pro Tips</h3>
+                            <p>Don't forget a universal adapter, portable charger, and a first-aid kit. Make digital copies of important documents.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-inner">
+                        <div class="tip-card-front">
+                            <h3>Photography Tips</h3>
+                            <p>Capture the golden hour (shortly after sunrise or before sunset) for the best lighting.</p>
+                            <div class="tip-icon"><i class="fas fa-camera fa-3x"></i></div>
+                        </div>
+                        <div class="tip-card-back">
+                            <h3>Camera Settings</h3>
+                            <p>Always ask permission before photographing locals, and try different angles for unique perspectives. Use the rule of thirds for composition.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-card-inner">
+                        <div class="tip-card-front">
+                            <h3>Cultural Etiquette</h3>
+                            <p>Research local customs before you travel. Learn a few basic phrases in the local language.</p>
+                            <div class="tip-icon"><i class="fas fa-globe fa-3x"></i></div>
+                        </div>
+                        <div class="tip-card-back">
+                            <h3>Respect Local Customs</h3>
+                            <p>Respect dress codes at religious sites, and always ask before entering private spaces. Be mindful of local dining etiquette.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Comment Section -->
+    <section id="comments" class="comment-section">
+        <div class="section-header">
+            <h2>SHARE YOUR THOUGHTS</h2>
+            <div class="underline"></div>
+        </div>
+        
+        <div class="comment-form">
+            <h3>Leave a Comment</h3>
+            <form>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="comment">Comment</label>
+                    <textarea id="comment" name="comment" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Post Comment</button>
+            </form>
+        </div>
+        
+        <div class="comments-container">
+            <div class="comment">
+                <div class="comment-header">
+                    <span class="comment-author">John Traveler</span>
+                    <span class="comment-date">Jun 15, 2023</span>
+                </div>
+                <div class="comment-body">
+                    <p>I love your photos from Bali! The rice terraces look absolutely stunning. What camera did you use to capture those shots?</p>
+                </div>
+            </div>
+            <div class="comment">
+                <div class="comment-header">
+                    <span class="comment-author">Sarah Explorer</span>
+                    <span class="comment-date">Jun 10, 2023</span>
+                </div>
+                <div class="comment-body">
+                    <p>Your travel tips have been so helpful for my upcoming trip to Japan. I especially appreciate the advice about cultural etiquette. Can't wait to see more of your adventures!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <a href="#">Wanderlust</a>
+            </div>
+            <div class="footer-links">
+                <div class="footer-section">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="#">Destinations</a></li>
+                        <li><a href="#">Travel Guides</a></li>
+                        <li><a href="#">Travel Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="#">About Me</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span class="current-year">2023</span> Wanderlust. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Update copyright year
+        document.querySelector('.current-year').textContent = new Date().getFullYear();
+    </script>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
